@@ -1,7 +1,7 @@
 # Homebrew tap
 
 ```bash
-brew install --cask davidnordqvist/tap/termight
+brew install --cask davidnordqvist/termight/termight
 ```
 
 [Termight](https://github.com/DavidNordqvist/Termight) runs shell commands from
