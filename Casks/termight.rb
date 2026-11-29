@@ -1,6 +1,6 @@
 cask "termight" do
-  version "0.3.0"
-  sha256 "735caac12417bede8ca0bc7ce00f97d2a599d6bc6706c53aaecb66231c8f0418"
+  version "0.4.0"
+  sha256 "c84a90c3f6a2bcc82bbee05441baa3a253dcf9d45a464044756208555815fdc5"
 
   url "https://github.com/DavidNordqvist/Termight/releases/download/v#{version}/Termight-#{version}.dmg"
   name "Termight"
